@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<>html
+<head>
+<title>Service Iquiry Form</title>
+
+<style>
+body{
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+form{
+    display: inline-block;
+    text-align: left;
+}
+</style>
+
+</head>
+
+<body>
+
+<svg width="200" height="200" viewBox="0 0 200 200">
+
+  <!-- Background Circle -->
+  <circle cx="100" cy="100" r="90" fill="#4CAF50"/>
+
+  <!-- Document Shape -->
+  <rect x="60" y="45" width="80" height="110" rx="8" fill="white"/>
+
+  <!-- Lines -->
+  <line x1="75" y1="70" x2="125" y2="70" stroke="#4CAF50" stroke-width="3"/>
+  <line x1="75" y1="85" x2="125" y2="85" stroke="#4CAF50" stroke-width="3"/>
+  <line x1="75" y1="100" x2="115" y2="100" stroke="#4CAF50" stroke-width="3"/>
+
+  <!-- Question Mark -->
+  <text x="100" y="140" text-anchor="middle" font-size="40" fill="#4CAF50">?</text>
+
+</svg>
+
+<h2>Welcome To My Website</h2>
+
+<form>
+
+<label>Full Name:</label><br>
+<input type="text" required><br><br>
+
+<label>Email:</label><br>
+<input type="email" required><br><br>
+
+<label>Phone Number:</label><br>
+<input type="tel" pattern="[0-9]{11}" placeholder="11 digits" required><br><br>
+
+<label>Date:</label><br>
+<input type="date" required><br><br>
+
+<label>Message:</label><br>
+<textarea required></textarea><br><br>
+
+<input type="submit" value="Submit">
+
+</form>
+
+</body>
+</html>
+
